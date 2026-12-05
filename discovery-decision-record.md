@@ -6,7 +6,7 @@ Status: **Owner-approved — Discovery complete**
 
 This record covers only the planning leaf `[Discovery] Confirm portfolio content, visual direction, and technical boundaries` from `portfolio-milestone.md`. That milestone is the project plan. Its constraints are treated as acceptance criteria: this record does not authorize implementation, dependency or architecture selection, publishing, personal data, or use of assets whose rights are unconfirmed.
 
-## Proposed experience map
+## Approved experience map
 
 | Scene item | Destination | Development content | Direct entry and return |
 | --- | --- | --- | --- |
@@ -21,7 +21,7 @@ Every destination also needs an equivalent persistent, semantic menu. No section
 
 The supplied files indicate a pastel pixel-art garden scene with cherry blossoms, grass, and flowers. `landscape with all items and character.jpg` is a combined composition reference; `landscape.jpg` is the scene without foreground objects; `landscape with character shadow.jpg` is another composition candidate; `character.png` is a separate character candidate; `laptop.png`, `notebookk.png`, `phone.png`, and `idpixel.png` are separate object candidates. These are owner-supplied references. The portfolio owner approved the supplied visual direction and character for this project on 2026-12-05. The supplied folder does not include asset creation provenance or third-party license terms; record those in the asset manifest before public release. Asset selection, cropping, and responsive composition remain open.
 
-## MOCK content contracts for owner review
+## MOCK content contracts
 
 Over-limit or malformed records are rejected from rendering with a stable diagnostic; strings are not silently truncated. Optional missing fields are omitted or rendered using a neutral MOCK fallback. The portfolio owner approved these limits on 2026-12-05.
 
@@ -61,5 +61,6 @@ These contracts describe placeholder data only. They do not approve biography, p
 
 ## Proof / replay
 
-Reviewer verifies that each of the four objects maps to exactly one declared destination, checks each pending approval above, and confirms no real personal content or implementation decisions were added. Discovery is complete: the owner approved the record on 2026-12-05 and it is present in the repository.
+Reviewer verifies that each of the four objects maps to exactly one declared destination, verifies the approved decisions above, and confirms no real personal content or implementation decisions were added. Discovery is complete: the owner approved the record on 2026-12-05 and it is present in the repository.
+
 
